@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10130e">
+    <title>FALLOUT | Os Jogos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-symbol">☢</span>
+            <span>FALLOUT</span>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">INÍCIO</a>
+            <a href="jogos.html" class="active">JOGOS</a>
+            <a href="serie.html">SÉRIE</a>
+            <a href="universo.html">UNIVERSO</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            ☰
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero games-hero">
+            <div class="hero-content">
+                <p class="eyebrow">VAULT-TEC GAMING DATABASE</p>
+
+                <h1>ESCOLHA<br>SEU CAMINHO.</h1>
+
+                <p class="hero-description">
+                    Explore os jogos da franquia Fallout. Descubra
+                    diferentes regiões, personagens, histórias e
+                    decisões que moldaram o destino do mundo pós-guerra.
+                </p>
+
+                <a href="#games" class="main-button">
+                    ACESSAR CATÁLOGO
+                </a>
+            </div>
+
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section class="intro-section">
+            <div class="section-heading">
+                <span class="section-label">ARQUIVO 001 — VIDEOGAMES</span>
+                <h2>UMA FRANQUIA, MUITOS DESTINOS</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <p class="intro-text">
+                Desde suas primeiras aventuras com perspectiva isométrica
+                até os enormes mundos abertos em primeira e terceira pessoa,
+                Fallout construiu uma identidade própria nos RPGs.
+                Cada jogo apresenta uma região diferente, personagens
+                memoráveis e escolhas capazes de alterar o rumo da história.
+            </p>
+        </section>
+
+        <section class="games-catalog" id="games">
+
+            <div class="section-heading">
+                <span class="section-label">ARQUIVO 002 — CATÁLOGO</span>
+                <h2>JOGOS PRINCIPAIS</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="games-grid">
+
+                <article class="game-card">
+                    <div class="game-card-header">
+                        <span>1997</span>
+                        <span>RPG ISOMÉTRICO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT</h3>
+                        <p class="game-location">CALIFÓRNIA</p>
+                        <p>
+                            O início da franquia. O jogador deixa o
+                            Refúgio 13 em busca de um dispositivo
+                            essencial para a sobrevivência de sua comunidade.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>INTERPLAY</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card-header">
+                        <span>1998</span>
+                        <span>RPG ISOMÉTRICO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT 2</h3>
+                        <p class="game-location">CALIFÓRNIA</p>
+                        <p>
+                            Décadas depois do primeiro jogo, um descendente
+                            do protagonista precisa encontrar uma tecnologia
+                            capaz de salvar sua comunidade.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>BLACK ISLE STUDIOS</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card-header">
+                        <span>2001</span>
+                        <span>RPG ISOMÉTRICO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT TACTICS</h3>
+                        <p class="game-location">CENTRO-OESTE DOS EUA</p>
+                        <p>
+                            Uma experiência focada em combates táticos,
+                            acompanhando uma divisão da Irmandade do Aço
+                            em suas operações pelo território.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>MICRO FORTÉ</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card-header">
+                        <span>2004</span>
+                        <span>RPG DE AÇÃO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT: BROTHERHOOD OF STEEL</h3>
+                        <p class="game-location">TEXAS</p>
+                        <p>
+                            Um título de ação que acompanha integrantes
+                            da Irmandade do Aço em uma jornada contra
+                            ameaças do mundo pós-apocalíptico.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>INTERPLAY</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card featured-game">
+                    <div class="game-card-header">
+                        <span>2008</span>
+                        <span>RPG EM MUNDO ABERTO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT 3</h3>
+                        <p class="game-location">WASHINGTON, D.C.</p>
+                        <p>
+                            O jogador deixa o Refúgio 101 para procurar
+                            seu pai na região devastada de Washington,
+                            enfrentando perigos e descobrindo segredos.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>BETHESDA GAME STUDIOS</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card featured-game">
+                    <div class="game-card-header">
+                        <span>2010</span>
+                        <span>RPG EM MUNDO ABERTO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT: NEW VEGAS</h3>
+                        <p class="game-location">NEVADA</p>
+                        <p>
+                            Um mensageiro sobrevive a uma tentativa
+                            de assassinato e acaba envolvido em uma
+                            disputa pelo controle de New Vegas e da região.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>OBSIDIAN ENTERTAINMENT</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card featured-game">
+                    <div class="game-card-header">
+                        <span>2015</span>
+                        <span>RPG EM MUNDO ABERTO</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT 4</h3>
+                        <p class="game-location">COMMONWEALTH — BOSTON</p>
+                        <p>
+                            O único sobrevivente do Refúgio 111 desperta
+                            em um mundo desconhecido e parte em busca
+                            de seu filho desaparecido.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>BETHESDA GAME STUDIOS</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card featured-game">
+                    <div class="game-card-header">
+                        <span>2018</span>
+                        <span>RPG ONLINE</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>FALLOUT 76</h3>
+                        <p class="game-location">APPALACHIA — VIRGÍNIA OCIDENTAL</p>
+                        <p>
+                            Os moradores do Refúgio 76 retornam à superfície
+                            para explorar Appalachia, reconstruir comunidades
+                            e enfrentar ameaças em um mundo compartilhado.
+                        </p>
+                        <div class="game-details">
+                            <span>DESENVOLVEDORA</span>
+                            <strong>BETHESDA GAME STUDIOS</strong>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="game-mechanics-section">
+
+            <div class="section-heading">
+                <span class="section-label">ARQUIVO 003 — MECÂNICAS</span>
+                <h2>COMO SE JOGA FALLOUT?</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="mechanics-grid">
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">01</span>
+                    <h3>EXPLORAÇÃO</h3>
+                    <p>
+                        Descubra cidades abandonadas, abrigos subterrâneos,
+                        instalações secretas e regiões desconhecidas.
+                    </p>
+                </article>
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">02</span>
+                    <h3>ESCOLHAS E CONSEQUÊNCIAS</h3>
+                    <p>
+                        Suas decisões podem modificar relações com
+                        personagens, facções e o destino de comunidades.
+                    </p>
+                </article>
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">03</span>
+                    <h3>SISTEMA S.P.E.C.I.A.L.</h3>
+                    <p>
+                        Um sistema de atributos que define características
+                        como força, percepção, resistência, carisma,
+                        inteligência, agilidade e sorte.
+                    </p>
+                </article>
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">04</span>
+                    <h3>SOBREVIVÊNCIA</h3>
+                    <p>
+                        Administre recursos, equipamentos, munições
+                        e suprimentos enquanto enfrenta os perigos do ermo.
+                    </p>
+                </article>
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">05</span>
+                    <h3>PERSONALIZAÇÃO</h3>
+                    <p>
+                        Desenvolva habilidades, escolha equipamentos
+                        e construa um personagem com características próprias.
+                    </p>
+                </article>
+
+                <article class="mechanic-card">
+                    <span class="mechanic-number">06</span>
+                    <h3>COMBATE</h3>
+                    <p>
+                        Enfrente criaturas, robôs e grupos hostis utilizando
+                        diferentes estratégias e equipamentos.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="special-section">
+
+            <div class="section-heading">
+                <span class="section-label">ARQUIVO 004 — ATRIBUTOS</span>
+                <h2>SISTEMA S.P.E.C.I.A.L.</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <p class="intro-text">
+                O S.P.E.C.I.A.L. é o sistema de atributos característico
+                da franquia. Ele representa as capacidades do personagem
+                e influencia suas possibilidades durante a aventura.
+            </p>
+
+            <div class="special-grid">
+
+                <article class="special-card">
+                    <span>S</span>
+                    <h3>STRENGTH</h3>
+                    <p>Força física e capacidade de carga.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>P</span>
+                    <h3>PERCEPTION</h3>
+                    <p>Percepção do ambiente e precisão.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>E</span>
+                    <h3>ENDURANCE</h3>
+                    <p>Resistência física e capacidade de sobrevivência.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>C</span>
+                    <h3>CHARISMA</h3>
+                    <p>Influência social e capacidade de persuasão.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>I</span>
+                    <h3>INTELLIGENCE</h3>
+                    <p>Conhecimento e raciocínio.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>A</span>
+                    <h3>AGILITY</h3>
+                    <p>Velocidade, coordenação e reflexos.</p>
+                </article>
+
+                <article class="special-card">
+                    <span>L</span>
+                    <h3>LUCK</h3>
+                    <p>Sorte e influência de acontecimentos aleatórios.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="games-navigation-section">
+            <span class="section-label">CONTINUE SUA INVESTIGAÇÃO</span>
+            <h2>O UNIVERSO NÃO TERMINA AQUI.</h2>
+            <div class="games-navigation-links">
+                <a href="universo.html" class="main-button">
+                    EXPLORAR O UNIVERSO
+                </a>
+                <a href="serie.html" class="main-button">
+                    CONHECER A SÉRIE
+                </a>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <span class="quote-symbol">☢</span>
+            <h2>WAR. WAR NEVER CHANGES.</h2>
+            <p>Cada escolha escreve uma nova história.</p>
+            <span class="quote-symbol">☢</span>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo">☢ FALLOUT</div>
+
+        <p>
+            UM ARQUIVO NÃO OFICIAL DEDICADO AO UNIVERSO DE FALLOUT.
+        </p>
+
+        <span>PLEASE STAND BY</span>
+    </footer>
+
+</body>
+</html>

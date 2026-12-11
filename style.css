@@ -1,0 +1,1132 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Share+Tech+Mono&display=swap');
+
+:root {
+    --background: #10130e;
+    --surface: #191e15;
+    --surface-light: #242b1d;
+    --green: #a6c65b;
+    --green-dark: #627d32;
+    --yellow: #e4c75a;
+    --text: #e4e5d8;
+    --muted: #969b83;
+    --border: rgba(166, 198, 91, 0.25);
+    --danger: #b85c45;
+    --font-title: 'Oswald', sans-serif;
+    --font-tech: 'Share Tech Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--font-tech);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+::selection {
+    background: var(--green);
+    color: var(--background);
+}
+
+/* CABEÇALHO */
+
+.header {
+    width: 100%;
+    min-height: 76px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(16, 19, 14, 0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo-symbol {
+    color: var(--yellow);
+    font-size: 2rem;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--green);
+}
+
+.navigation a.active {
+    border-bottom: 2px solid var(--green);
+    padding-bottom: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    color: var(--green);
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 7px 12px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ELEMENTOS GERAIS */
+
+.eyebrow,
+.section-label {
+    color: var(--yellow);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.section-heading p {
+    margin-top: 15px;
+    color: var(--muted);
+    max-width: 650px;
+}
+
+.heading-line {
+    width: 85px;
+    height: 3px;
+    margin-top: 18px;
+    background: var(--yellow);
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 25px;
+    color: var(--background);
+    background: var(--green);
+    border: 1px solid var(--green);
+    font-family: var(--font-tech);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    color: var(--green);
+    background: transparent;
+    transform: translateY(-3px);
+}
+
+/* PÁGINA INICIAL */
+
+.hero {
+    min-height: 590px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(16, 19, 14, 0.98), rgba(16, 19, 14, 0.65)),
+        radial-gradient(circle at 75% 50%, rgba(98, 125, 50, 0.2), transparent 45%);
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero h1 {
+    margin: 20px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: clamp(3.2rem, 8vw, 6rem);
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.hero-description {
+    max-width: 550px;
+    margin-bottom: 30px;
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.intro-section,
+.explore-section,
+.quote-section,
+.lore-section,
+.factions-section,
+.creatures-section,
+.technology-section,
+.vault-section,
+.games-catalog,
+.game-mechanics-section,
+.special-section,
+.games-navigation-section,
+.series-intro,
+.series-characters,
+.series-world,
+.series-seasons,
+.series-connection {
+    padding: 85px 9%;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.intro-text {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.intro-text p + p {
+    margin-top: 18px;
+}
+
+.explore-section {
+    background: var(--surface);
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.explore-card {
+    min-height: 260px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.explore-card:hover {
+    border-color: var(--green);
+    transform: translateY(-6px);
+}
+
+.card-number {
+    color: var(--yellow);
+    font-size: 0.85rem;
+}
+
+.card-content h3 {
+    margin: 15px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.7rem;
+    text-transform: uppercase;
+}
+
+.card-content p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.card-link {
+    margin-top: 22px;
+    color: var(--yellow);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.quote-section {
+    text-align: center;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.quote-symbol {
+    display: block;
+    color: var(--yellow);
+    font-family: var(--font-title);
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.quote-section p {
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    text-transform: uppercase;
+}
+
+.quote-author {
+    display: block;
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+}
+
+/* UNIVERSO */
+
+.universe-hero,
+.games-hero,
+.series-hero {
+    min-height: 470px;
+    padding: 90px 9%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(16, 19, 14, 0.98), rgba(16, 19, 14, 0.72)),
+        radial-gradient(circle at 75% 50%, rgba(166, 198, 91, 0.16), transparent 45%);
+    border-bottom: 1px solid var(--border);
+}
+
+.universe-hero h1,
+.games-hero h1,
+.series-hero h1 {
+    max-width: 800px;
+    margin: 15px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: clamp(3rem, 7vw, 5rem);
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.universe-hero p,
+.games-hero p,
+.series-hero p {
+    max-width: 600px;
+    color: var(--muted);
+}
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 35px;
+    border-left: 2px solid var(--green-dark);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: -44px;
+    width: 16px;
+    height: 16px;
+    background: var(--yellow);
+    border: 3px solid var(--background);
+    border-radius: 50%;
+}
+
+.timeline-date {
+    color: var(--yellow);
+    font-size: 0.85rem;
+}
+
+.timeline-content h3 {
+    margin: 8px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+}
+
+.timeline-content p {
+    color: var(--muted);
+}
+
+.factions-section,
+.technology-section,
+.games-catalog,
+.special-section,
+.series-characters,
+.series-seasons {
+    background: var(--surface);
+}
+
+.faction-grid,
+.creature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.faction-card,
+.creature-card {
+    padding: 28px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.faction-card:hover,
+.creature-card:hover {
+    border-color: var(--green);
+    transform: translateY(-5px);
+}
+
+.faction-number {
+    color: var(--yellow);
+    font-size: 0.85rem;
+}
+
+.faction-card h3,
+.creature-card h3 {
+    margin: 15px 0 10px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.faction-card p,
+.creature-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.creature-tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 5px 10px;
+    color: var(--yellow);
+    border: 1px solid var(--border);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.technology-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.technology-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+}
+
+.technology-icon {
+    color: var(--yellow);
+    font-size: 1.8rem;
+}
+
+.technology-item h3 {
+    margin-bottom: 7px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.3rem;
+}
+
+.technology-item p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.vault-section {
+    background: var(--surface);
+}
+
+.vault-content {
+    max-width: 850px;
+    padding: 35px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+}
+
+.vault-content h3 {
+    margin-bottom: 15px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+}
+
+.vault-content p {
+    color: var(--muted);
+}
+
+/* JOGOS */
+
+.games-hero {
+    min-height: 450px;
+}
+
+.games-catalog {
+    background: var(--background);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.game-card {
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    border-color: var(--green);
+    transform: translateY(-5px);
+}
+
+.game-card-header {
+    padding: 22px 25px;
+    background: var(--surface-light);
+    border-bottom: 1px solid var(--border);
+}
+
+.game-card-header h3 {
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.6rem;
+    text-transform: uppercase;
+}
+
+.game-card-content {
+    padding: 25px;
+}
+
+.game-location {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--yellow);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.game-card-content p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.game-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.game-details span {
+    padding: 5px 10px;
+    color: var(--green);
+    border: 1px solid var(--border);
+    font-size: 0.75rem;
+}
+
+.featured-game {
+    border-color: var(--yellow);
+}
+
+.game-mechanics-section {
+    background: var(--surface);
+}
+
+.mechanics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.mechanic-card {
+    padding: 25px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+}
+
+.mechanic-number {
+    color: var(--yellow);
+    font-size: 0.9rem;
+}
+
+.mechanic-card h3 {
+    margin: 12px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+}
+
+.mechanic-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.special-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.special-card {
+    padding: 22px 15px;
+    text-align: center;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+}
+
+.special-card h3 {
+    color: var(--yellow);
+    font-family: var(--font-title);
+    font-size: 2rem;
+}
+
+.special-card h4 {
+    margin: 5px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+}
+
+.special-card p {
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.games-navigation-section {
+    background: var(--surface);
+}
+
+.games-navigation-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* SÉRIE */
+
+.series-hero {
+    min-height: 570px;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.series-hero-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.series-hero-image {
+    flex: 0 1 370px;
+    max-height: 440px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: 12px 12px 0 rgba(98, 125, 50, 0.2);
+}
+
+.series-hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+}
+
+.series-hero .main-button {
+    margin-top: 25px;
+}
+
+.series-intro-content,
+.series-world-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.series-intro-image,
+.series-world-image {
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.series-intro-image img,
+.series-world-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.series-intro-image:hover img,
+.series-world-image:hover img {
+    transform: scale(1.04);
+}
+
+.series-intro-text p,
+.series-world-text p {
+    margin-bottom: 18px;
+    color: var(--muted);
+}
+
+.series-character-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.series-character-card {
+    overflow: hidden;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.series-character-card:hover {
+    border-color: var(--green);
+    transform: translateY(-6px);
+}
+
+.series-character-image {
+    height: 300px;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.series-character-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.series-character-card:hover .series-character-image img {
+    transform: scale(1.05);
+}
+
+.series-character-content {
+    padding: 25px;
+}
+
+.series-character-number,
+.series-season-label {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+}
+
+.series-character-content h3 {
+    margin: 10px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.7rem;
+}
+
+.series-character-content p {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.series-character-tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 5px 10px;
+    color: var(--yellow);
+    border: 1px solid var(--border);
+    font-size: 0.72rem;
+}
+
+.series-world {
+    background: var(--surface);
+}
+
+.series-world-text h3 {
+    margin: 18px 0 7px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+}
+
+.series-world-text h3:first-child {
+    margin-top: 0;
+}
+
+.series-season-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.series-season-card {
+    overflow: hidden;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.series-season-card:hover {
+    border-color: var(--green);
+    transform: translateY(-5px);
+}
+
+.series-season-image {
+    height: 300px;
+    overflow: hidden;
+}
+
+.series-season-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.series-season-card:hover .series-season-image img {
+    transform: scale(1.04);
+}
+
+.series-season-content {
+    padding: 25px;
+}
+
+.series-season-content h3 {
+    margin: 10px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+}
+
+.series-season-content p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.series-poster {
+    min-height: 350px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(16, 19, 14, 0.88), rgba(16, 19, 14, 0.92)),
+        radial-gradient(circle, rgba(166, 198, 91, 0.22), transparent 70%);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.series-poster-content {
+    max-width: 750px;
+}
+
+.series-poster h2 {
+    margin: 15px 0;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+}
+
+.series-poster p {
+    color: var(--muted);
+}
+
+/* RODAPÉ */
+
+.footer {
+    padding: 45px 7%;
+    text-align: center;
+    background: #0b0e09;
+    border-top: 1px solid var(--border);
+}
+
+.footer-logo {
+    margin-bottom: 12px;
+    color: var(--green);
+    font-family: var(--font-title);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.footer-copy {
+    margin-top: 18px;
+    font-size: 0.75rem !important;
+}
+
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 1000px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    .intro-section,
+    .series-intro-content,
+    .series-world-content {
+        gap: 30px;
+    }
+
+    .cards-container,
+    .faction-grid,
+    .creature-grid,
+    .series-character-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .special-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .series-hero {
+        gap: 30px;
+    }
+
+    .series-hero-image {
+        flex-basis: 300px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 700px) {
+    html {
+        scroll-padding-top: 75px;
+    }
+
+    .header {
+        min-height: 68px;
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .logo-symbol {
+        font-size: 1.7rem;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .navigation a {
+        width: 100%;
+        padding: 5px 0;
+    }
+
+    .hero,
+    .universe-hero,
+    .games-hero,
+    .series-hero {
+        min-height: auto;
+        padding: 85px 7%;
+    }
+
+    .hero h1,
+    .universe-hero h1,
+    .games-hero h1,
+    .series-hero h1 {
+        font-size: clamp(2.7rem, 12vw, 4rem);
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .intro-section,
+    .explore-section,
+    .quote-section,
+    .lore-section,
+    .factions-section,
+    .creatures-section,
+    .technology-section,
+    .vault-section,
+    .games-catalog,
+    .game-mechanics-section,
+    .special-section,
+    .games-navigation-section,
+    .series-intro,
+    .series-characters,
+    .series-world,
+    .series-seasons,
+    .series-connection {
+        padding: 65px 7%;
+    }
+
+    .intro-section,
+    .series-intro-content,
+    .series-world-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.2rem;
+    }
+
+    .cards-container,
+    .faction-grid,
+    .creature-grid,
+    .games-grid,
+    .mechanics-grid,
+    .series-character-grid,
+    .series-season-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .technology-list {
+        grid-template-columns: 1fr;
+    }
+
+    .special-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -34px;
+    }
+
+    .timeline-item {
+        padding: 20px;
+    }
+
+    .vault-content {
+        padding: 25px;
+    }
+
+    .series-hero {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .series-hero-image {
+        width: 100%;
+        max-height: 380px;
+        flex: auto;
+    }
+
+    .series-hero-image img {
+        height: 380px;
+    }
+
+    .series-character-image {
+        height: 350px;
+    }
+
+    .series-season-image {
+        height: 250px;
+    }
+
+    .series-intro-image img,
+    .series-world-image img {
+        height: 270px;
+    }
+
+    .series-poster {
+        padding: 65px 7%;
+    }
+
+    .games-navigation-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .games-navigation-links .main-butto
